@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kngu - Flower Shop</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="promotion-bar">
+        <p>All featured product 50% off Shop Now</p>
+        <button class="promo-close" aria-label="Close" onclick="this.parentElement.style.display='none'"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+
+    <header class="main-header">
+        <div class="container header-container">
+            <!-- Added Hamburger Menu Button -->
+            <button class="mobile-menu-btn" aria-label="Toggle Menu" onclick="document.querySelector('.main-nav').classList.toggle('active')">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            
+            <div class="logo">
+                Kngu.
+            </div>
+            
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#" class="active">HOME</a></li>
+                    <li class="dropdown">
+                        <a href="#">SHOP <i class="fa-solid fa-chevron-down" style="font-size: 0.75rem; margin-left: 4px;"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#">All Products</a></li>
+                            <li><a href="#">Best Sellers</a></li>
+                            <li><a href="#">New Arrivals</a></li>
+                        </ul>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#">BLOG <i class="fa-solid fa-chevron-down" style="font-size: 0.75rem; margin-left: 4px;"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#">Floral Tips</a></li>
+                            <li><a href="#">Care Guide</a></li>
+                            <li><a href="#">Event Decor</a></li>
+                        </ul>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#">PAGES <i class="fa-solid fa-chevron-down" style="font-size: 0.75rem; margin-left: 4px;"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#">About Us</a></li>
+                            <li><a href="#">Our Team</a></li>
+                            <li><a href="#">FAQ</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#">CONTACT</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-actions">
+                <div class="search-bar">
+                    <input type="text" placeholder="Search...">
+                    <button><i class="fa-solid fa-magnifying-glass"></i></button>
+                </div>
+                <a href="#" class="icon-link"><i class="fa-regular fa-user"></i></a>
+                <a href="#" class="icon-link cart-icon">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-badge">3</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <div class="badge-line"></div>
+                        <div class="badge-text">20% Off For<br>New Members</div>
+                    </div>
+                    <h1>HAPPY MOTHER'S DAY!</h1>
+                    <p>Bouquets your mom will love!</p>
+                    <a href="#" class="btn btn-primary">START SHOPPING</a>
+                </div>
+            </div>
+            <button class="slider-btn prev"><i class="fa-solid fa-chevron-left"></i></button>
+            <button class="slider-btn next"><i class="fa-solid fa-chevron-right"></i></button>
+        </section>
+
+        <section class="features">
+            <div class="container features-container">
+                <div class="feature-item">
+                    <div class="feature-icon blob-orange"><i class="fa-solid fa-truck-fast"></i></div>
+                    <div class="feature-text">
+                        <h4>Free Delivery</h4>
+                        <p>Free shipping around the<br>world for all orders over $120</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon blob-purple-teal"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                    <div class="feature-text">
+                        <h4>Online Order</h4>
+                        <p>Don't worry you can order<br>Online by our Site</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon blob-purple-blue"><i class="fa-solid fa-leaf"></i></div>
+                    <div class="feature-text">
+                        <h4>Freshness</h4>
+                        <p>You have freshness flowers<br>every single order</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon blob-green"><i class="fa-solid fa-palette"></i></div>
+                    <div class="feature-text">
+                        <h4>Made By Artists</h4>
+                        <p>World for all made by artists<br>orders over now</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="products-section container">
+            <div class="section-title">
+                <h2>New Products</h2>
+                <p>A perfect blend of creativity, energy, communication, happiness and love. Let us arrange a smile for you.</p>
+            </div>
+            
+            <div class="product-grid">
+                <article class="product-card">
+                    <div class="product-img">
+                        <div class="product-badge soldout">Soldout</div>
+                        <img src="images/product-1.png" alt="Spring Snowflake">
+                    </div>
+                    <div class="product-info">
+                        <div class="stars">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star" style="color: #ddd;"></i>
+                        </div>
+                        <h3>Spring Snowflake</h3>
+                        <div class="price">$19.00 <span class="old-price">$29.00</span></div>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-img">
+                        <img src="images/product-2.png" alt="Rock Soapwort">
+                    </div>
+                    <div class="product-info">
+                        <div class="stars">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star" style="color: #ddd;"></i>
+                        </div>
+                        <h3>Rock Soapwort</h3>
+                        <div class="price">$50.00</div>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-img">
+                        <div class="product-badge discount">-35%</div>
+                        <img src="images/product-3.png" alt="Scarlet Sage">
+                        <div class="countdown-timer">
+                            <div class="time-box"><span>00</span> Days</div>
+                            <div class="time-box"><span>00</span> Hour</div>
+                            <div class="time-box"><span>00</span> mint</div>
+                            <div class="time-box"><span>00</span> Sec</div>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="stars">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star" style="color: #ddd;"></i>
+                        </div>
+                        <h3>Scarlet Sage</h3>
+                        <div class="price">$39.00 <span class="old-price">$60.00</span></div>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-img">
+                        <img src="images/product-4.png" alt="Foxglove Flower">
+                    </div>
+                    <div class="product-info">
+                        <div class="stars">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star" style="color: #ddd;"></i>
+                        </div>
+                        <h3>Foxglove Flower</h3>
+                        <div class="price">$79.00</div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="promo-banner container">
+            <div class="promo-img">
+                <img src="images/promo-1.png" alt="Flower Arrangement">
+            </div>
+            <div class="promo-content">
+                <h2>Surprise Your Valentine! Let us arrange a smile For Her.</h2>
+                <p>Where flowers are our inspiration to create lasting memories. Whatever the occasion inspiration to create lasting memories....</p>
+                <ul class="promo-list">
+                    <li>Hand picked just for you.</li>
+                    <li>Hand picked just for you.</li>
+                    <li>Hand picked just for.</li>
+                </ul>
+                <a href="#" class="btn btn-primary">MORE DETAILS</a>
+            </div>
+        </section>
+
+        <section class="products-section container">
+            <div class="section-title">
+                <h2>Featured Items</h2>
+                <p>A perfect blend of creativity, energy, communication, happiness and love. Let us arrange a smile for you.</p>
+            </div>
+            
+            <ul class="filter-tabs">
+                <li class="active">NEW</li>
+                <li>FEATURED</li>
+                <li>BEST SELLERS</li>
+            </ul>
+
+            <div class="product-grid">
+                <article class="product-card">
+                    <div class="product-img">
+                        <div class="product-badge discount">-34%</div>
+                        <img src="images/product-6.png" alt="Lity Majesty Palm">
+                    </div>
+                    <div class="product-info">
+                        <div class="stars">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star" style="color: #ddd;"></i>
+                        </div>
+                        <h3>Lity Majesty Palm</h3>
+                        <div class="price">$19.00 <span class="old-price">$29.00</span></div>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-img">
+                        <div class="product-badge discount">-10%</div>
+                        <img src="images/product-5.png" alt="Wild Roses">
+                    </div>
+                    <div class="product-info">
+                        <div class="stars">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star" style="color: #ddd;"></i>
+                        </div>
+                        <h3>Wild Roses</h3>
+                        <div class="price">$19.00 <span class="old-price">$21.00</span></div>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-img">
+                        <div class="product-badge soldout">Soldout</div>
+                        <img src="images/product-1.png" alt="Spring Snowflake">
+                    </div>
+                    <div class="product-info">
+                        <div class="stars">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star" style="color: #ddd;"></i>
+                        </div>
+                        <h3>Spring Snowflake</h3>
+                        <div class="price">$19.00 <span class="old-price">$29.00</span></div>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-img">
+                        <div class="product-badge discount">-27%</div>
+                        <img src="images/product-2.png" alt="Rock Soapwort">
+                    </div>
+                    <div class="product-info">
+                        <div class="stars">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star" style="color: #ddd;"></i>
+                        </div>
+                        <h3>Rock Soapwort</h3>
+                        <div class="price">$55.00 <span class="old-price">$75.00</span></div>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-img">
+                        <img src="images/product-7.png" alt="Sweet Alyssum">
+                    </div>
+                    <div class="product-info">
+                        <div class="stars">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star" style="color: #ddd;"></i>
+                        </div>
+                        <h3>Sweet Alyssum</h3>
+                        <div class="price">$50.00</div>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-img">
+                        <div class="product-badge discount">-18%</div>
+                        <img src="images/product-9.png" alt="Summer Savory">
+                    </div>
+                    <div class="product-info">
+                        <div class="stars">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star" style="color: #ddd;"></i>
+                        </div>
+                        <h3>Summer Savory</h3>
+                        <div class="price">$40.00 <span class="old-price">$85.00</span></div>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-img">
+                        <img src="images/product-2.png" alt="Rock Soapwort">
+                    </div>
+                    <div class="product-info">
+                        <div class="stars">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star" style="color: #ddd;"></i>
+                        </div>
+                        <h3>Rock Soapwort</h3>
+                        <div class="price">$50.00</div>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-img">
+                        <div class="product-badge soldout">Soldout</div>
+                        <img src="images/product-8.png" alt="Majesty Palm">
+                    </div>
+                    <div class="product-info">
+                        <div class="stars">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star" style="color: #ddd;"></i>
+                        </div>
+                        <h3>Majesty Palm</h3>
+                        <div class="price">$19.00 <span class="old-price">$29.00</span></div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="review">
+            <div class="container review-container">
+                <button class="slider-btn prev" aria-label="Previous review">
+                    <i class="fa-solid fa-angle-left"></i>
+                </button>
+                
+                <div class="review-content">
+                    <p class="quote">Felis eu pede mollis pretium. Nullam dictum felis eu pede mollis pretium. Integer tincidunt. Cras dapibus lingua. felis eu pede mollis pretium.</p>
+                    <div class="author">
+                        <img src="images/Torvi.png" alt="Torvi">
+                        <div class="author-info">
+                            <strong>TORVI / COO</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="slider-btn next" aria-label="Next review">
+                    <i class="fa-solid fa-angle-right"></i>
+                </button>
+            </div>
+        </section>
+
+        <section class="experts-section container">
+            <div class="section-title">
+                <h2>Flower Experts</h2>
+                <p>A perfect blend of creativity, energy, communication, happiness and love. Let us arrange a smile for you.</p>
+            </div>
+            <div class="experts-grid">
+                <div class="expert-card">
+                    <img src="images/expert-1.png" alt="Marcos Alonso">
+                    <h4>Marcos Alonso</h4>
+                    <p>Biologist</p>
+                </div>
+                <div class="expert-card">
+                    <img src="images/expert-2.png" alt="Shara friken">
+                    <h4>Shara friken</h4>
+                    <p>Photographer</p>
+                </div>
+                <div class="expert-card">
+                    <img src="images/expert-3.png" alt="Torvi greac">
+                    <h4>Torvi greac</h4>
+                    <p>Founder</p>
+                </div>
+                <div class="expert-card">
+                    <img src="images/expert-4.png" alt="Alonso Gomej">
+                    <h4>Alonso Gomej</h4>
+                    <p>Florist</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="blog-section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>From Our Blog</h2>
+                    <p>A perfect blend of creativity, energy, communication, happiness and love. Let us arrange a smile for you.</p>
+                </div>
+                <div class="blog-grid">
+                    <article class="blog-card">
+                        <img src="images/blog-1.png" alt="White Tulips">
+                        <div class="blog-content">
+                            <h3><a href="#">Flower Beauty</a></h3>
+                            <div class="meta">By <span class="highlight">Shopify Team HasTheme / August 12, 2022</span></div>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incidid...</p>
+                            <div class="blog-footer">
+                                <a href="#" class="continue-reading">Continue Reading</a>
+                                <span class="comment-count"><i class="fa-regular fa-comment"></i> 0</span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="blog-card">
+                        <img src="images/blog-2.png" alt="Bridal Bouquet">
+                        <div class="blog-content">
+                            <h3><a href="#">Local Florists</a></h3>
+                            <div class="meta">By <span class="highlight">Shopify Team HasTheme / August 12, 2022</span></div>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incidid...</p>
+                            <div class="blog-footer">
+                                <a href="#" class="continue-reading">Continue Reading</a>
+                                <span class="comment-count"><i class="fa-regular fa-comment"></i> 0</span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="blog-card">
+                        <img src="images/blog-3.png" alt="Kids with flowers">
+                        <div class="blog-content">
+                            <h3><a href="#">Flower Power</a></h3>
+                            <div class="meta">By <span class="highlight">Shopify Team HasTheme / August 12, 2022</span></div>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incidid...</p>
+                            <div class="blog-footer">
+                                <a href="#" class="continue-reading">Continue Reading</a>
+                                <span class="comment-count"><i class="fa-regular fa-comment"></i> 0</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="newsletter-section container">
+            <h2>Join The Colorful Bunch!</h2>
+            <form class="newsletter-form">
+                <i class="fa-regular fa-envelope envelope-icon"></i>
+                <input type="email" placeholder="Your email address" required>
+                <button type="submit" class="submit-btn">SUBSCRIBE</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-container">
+            <div class="footer-col brand-col">
+                <div class="footer-logo">
+                    Kngu.
+                </div>
+                <p>A perfect blend of creativity, energy, communication, happiness and love. Let us arrange a smile for you.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#" aria-label="Google Plus"><i class="fa-brands fa-google-plus-g"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>INFORMATION</h4>
+                <ul>
+                    <li><a href="#">Search Terms</a></li>
+                    <li><a href="#">Advanced Search</a></li>
+                    <li><a href="#">Helps & Faqs</a></li>
+                    <li><a href="#">Store Location</a></li>
+                    <li><a href="#">Orders & Returns</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>MY ACCOUNT</h4>
+                <ul>
+                    <li><a href="#">Delivery</a></li>
+                    <li><a href="#">Legal Notice</a></li>
+                    <li><a href="#">Secure payment</a></li>
+                    <li><a href="#">Sitemap</a></li>
+                    <li><a href="#">About us</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>HELP</h4>
+                <ul>
+                    <li><a href="#">FAQ's</a></li>
+                    <li><a href="#">Pricing Plans</a></li>
+                    <li><a href="#">Track</a></li>
+                    <li><a href="#">Your Order</a></li>
+                    <li><a href="#">Returns</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>CUSTOMER SERVICE</h4>
+                <ul>
+                    <li><a href="#">My Account</a></li>
+                    <li><a href="#">Terms of Use</a></li>
+                    <li><a href="#">Deliveries & Returns</a></li>
+                    <li><a href="#">Gift card</a></li>
+                    <li><a href="#">Legal Notice</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom container">
+            <p>Copyright 2026 . All Rights Reserved</p>
+            <div class="payment-methods">
+                <img src="images/visa.png" alt="Visa">
+                <img src="images/master.png" alt="Mastercard">
+                <img src="images/paypal.png" alt="PayPal">
+                <img src="images/skrill.png" alt="Skrill">
+                <img src="images/maestro.png" alt="Maestro">
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
